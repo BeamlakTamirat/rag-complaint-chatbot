@@ -87,3 +87,5 @@ for entry in reversed(st.session_state.chat_history):  # Most recent first
         st.subheader("📚 Source Excerpts")
         st.code(entry["sources"])
         st.markdown("---")  # Divider between chats
+
+# App startup complete
