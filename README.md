@@ -124,3 +124,7 @@ pytest tests/
 ```
 
 Covers chunking logic, embedding correctness, FAISS index creation, and evaluation.
+
+
+## Usage
+Run `python app.py` to start the chatbot.
