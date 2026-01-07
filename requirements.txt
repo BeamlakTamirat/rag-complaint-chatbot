@@ -18,3 +18,4 @@ google-generativeai
 tabulate
 streamlit
 langchain-text-splitters
+# End of requirements
