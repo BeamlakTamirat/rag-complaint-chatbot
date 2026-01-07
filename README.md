@@ -128,3 +128,6 @@ Covers chunking logic, embedding correctness, FAISS index creation, and evaluati
 
 ## Usage
 Run `python app.py` to start the chatbot.
+
+## License
+Licensed under MIT License.
